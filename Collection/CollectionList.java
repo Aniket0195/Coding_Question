@@ -63,7 +63,7 @@ public class CollectionList {
         while(e.hasMoreElements())
         {
             System.out.println(e.nextElement());
-        }
+        } 
         
     }
 }
